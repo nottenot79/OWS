@@ -1,0 +1,10 @@
+PREFIX ex: <http://example.org/apple/>
+
+SELECT ?model ?launchPrice ?releaseDate
+WHERE {
+  ?phone ex:model ?model ;
+         ex:launchPrice ?launchPrice ;
+         ex:releaseDate ?releaseDate .
+  FILTER (?launchPrice >= 999)
+}
+ORDER BY ?releaseDate

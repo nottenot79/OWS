@@ -1,0 +1,4 @@
+shell.nix
+venv/
+run.sh
+

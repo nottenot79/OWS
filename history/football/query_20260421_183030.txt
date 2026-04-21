@@ -1,0 +1,12 @@
+PREFIX ex: <http://example.org/football/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?name ?birthDate
+WHERE {
+  ?player a ex:Player ;
+          foaf:name ?name ;
+          ex:birthDate ?birthDate .
+  FILTER (?birthDate < "1990-01-01"^^xsd:date)
+}
+ORDER BY ?birthDate

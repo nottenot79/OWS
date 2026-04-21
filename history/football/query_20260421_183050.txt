@@ -1,0 +1,9 @@
+PREFIX ex: <http://example.org/football/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?name ?achievement
+WHERE {
+  ?player foaf:name ?name ;
+          ex:achievement ?achievement .
+  FILTER (REGEX(?achievement, "World Cup|Champions League", "i"))
+}

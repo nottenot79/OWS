@@ -1,0 +1,76 @@
+@prefix ex: <http://example.org/cars/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <https://schema.org/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+# --- Bugatti ---
+ex:Bugatti_Chiron_Super_Sport
+    a ex:Supercar ;
+    ex:brand "Bugatti" ;
+    ex:model "Chiron Super Sport" ;
+    ex:releaseDate "2021-06-08"^^xsd:date ;
+    ex:engine "8.0L Quad-Turbo W16" ;
+    ex:price "3800000"^^xsd:integer .
+
+# --- Ferrari ---
+ex:Ferrari_SF90_Stradale
+    a ex:Supercar ;
+    ex:brand "Ferrari" ;
+    ex:model "SF90 Stradale" ;
+    ex:releaseDate "2019-05-29"^^xsd:date ;
+    ex:engine "4.0L Twin-Turbo V8 Hybrid" ;
+    ex:price "510000"^^xsd:integer .
+
+# --- Lamborghini ---
+ex:Lamborghini_Revuelto
+    a ex:Supercar ;
+    ex:brand "Lamborghini" ;
+    ex:model "Revuelto" ;
+    ex:releaseDate "2023-03-29"^^xsd:date ;
+    ex:engine "6.5L V12 Hybrid" ;
+    ex:price "600000"^^xsd:integer .
+
+# --- McLaren ---
+ex:McLaren_750S
+    a ex:Supercar ;
+    ex:brand "McLaren" ;
+    ex:model "750S" ;
+    ex:releaseDate "2023-04-26"^^xsd:date ;
+    ex:engine "4.0L Twin-Turbo V8" ;
+    ex:price "324000"^^xsd:integer .
+
+# --- Koenigsegg ---
+ex:Koenigsegg_Jesko_Absolut
+    a ex:Supercar ;
+    ex:brand "Koenigsegg" ;
+    ex:model "Jesko Absolut" ;
+    ex:releaseDate "2020-03-03"^^xsd:date ;
+    ex:engine "5.0L Twin-Turbo V8" ;
+    ex:price "3000000"^^xsd:integer .
+
+# --- Porsche ---
+ex:Porsche_911_GT3_RS
+    a ex:Supercar ;
+    ex:brand "Porsche" ;
+    ex:model "911 GT3 RS (992)" ;
+    ex:releaseDate "2022-08-17"^^xsd:date ;
+    ex:engine "4.0L Flat-6" ;
+    ex:price "223800"^^xsd:integer .
+
+# --- Pagani ---
+ex:Pagani_Utopia
+    a ex:Supercar ;
+    ex:brand "Pagani" ;
+    ex:model "Utopia" ;
+    ex:releaseDate "2022-09-12"^^xsd:date ;
+    ex:engine "6.0L Twin-Turbo V12" ;
+    ex:price "2190000"^^xsd:integer .
+
+# --- Aston Martin ---
+ex:Aston_Martin_Valkyrie
+    a ex:Supercar ;
+    ex:brand "Aston Martin" ;
+    ex:model "Valkyrie" ;
+    ex:releaseDate "2021-11-04"^^xsd:date ;
+    ex:engine "6.5L V12" ;
+    ex:price "3500000"^^xsd:integer .

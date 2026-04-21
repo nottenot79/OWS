@@ -1,0 +1,78 @@
+@prefix ex: <http://example.org/apple/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# --- The 3G Era ---
+ex:iPhone_3G
+    a ex:Smartphone ;
+    ex:model "iPhone 3G" ;
+    ex:releaseDate "2008-07-11"^^xsd:date ;
+    ex:launchPrice "199"^^xsd:integer ;
+    ex:newFeature "App Store, 3G Data, GPS" .
+
+ex:iPhone_3GS
+    a ex:Smartphone ;
+    ex:model "iPhone 3GS" ;
+    ex:releaseDate "2009-06-19"^^xsd:date ;
+    ex:launchPrice "199"^^xsd:integer ;
+    ex:newFeature "Video Recording, Voice Control, Compass" .
+
+# --- The Retina & Siri Era ---
+ex:iPhone_4
+    a ex:Smartphone ;
+    ex:model "iPhone 4" ;
+    ex:releaseDate "2010-06-24"^^xsd:date ;
+    ex:launchPrice "199"^^xsd:integer ;
+    ex:newFeature "Retina Display, FaceTime, Front Camera" .
+
+ex:iPhone_4S
+    a ex:Smartphone ;
+    ex:model "iPhone 4S" ;
+    ex:releaseDate "2011-10-14"^^xsd:date ;
+    ex:launchPrice "199"^^xsd:integer ;
+    ex:newFeature "Siri, iCloud, 1080p Video" .
+
+# --- The Modern Transition ---
+ex:iPhone_5
+    a ex:Smartphone ;
+    ex:model "iPhone 5" ;
+    ex:releaseDate "2012-09-21"^^xsd:date ;
+    ex:launchPrice "199"^^xsd:integer ;
+    ex:newFeature "4-inch Display, Lightning Connector, LTE" .
+
+ex:iPhone_5S
+    a ex:Smartphone ;
+    ex:model "iPhone 5S" ;
+    ex:releaseDate "2013-09-20"^^xsd:date ;
+    ex:launchPrice "199"^^xsd:integer ;
+    ex:newFeature "Touch ID, 64-bit A7 Chip, M7 Coprocessor" .
+
+# --- The "Big" Era ---
+ex:iPhone_6_Plus
+    a ex:Smartphone ;
+    ex:model "iPhone 6 Plus" ;
+    ex:releaseDate "2014-09-19"^^xsd:date ;
+    ex:launchPrice "299"^^xsd:integer ;
+    ex:newFeature "5.5-inch Retina HD, Apple Pay (NFC), OIS" .
+
+# --- The X Factor ---
+ex:iPhone_X
+    a ex:Smartphone ;
+    ex:model "iPhone X" ;
+    ex:releaseDate "2017-11-03"^^xsd:date ;
+    ex:launchPrice "999"^^xsd:integer ;
+    ex:newFeature "Face ID, OLED Edge-to-Edge Display, Animoji" .
+
+# --- The 5G & Pro Era ---
+ex:iPhone_12_Pro
+    a ex:Smartphone ;
+    ex:model "iPhone 12 Pro" ;
+    ex:releaseDate "2020-10-23"^^xsd:date ;
+    ex:launchPrice "999"^^xsd:integer ;
+    ex:newFeature "5G Connectivity, LiDAR Scanner, MagSafe" .
+
+ex:iPhone_16_Pro
+    a ex:Smartphone ;
+    ex:model "iPhone 16 Pro" ;
+    ex:releaseDate "2024-09-20"^^xsd:date ;
+    ex:launchPrice "999"^^xsd:integer ;
+    ex:newFeature "Apple Intelligence, Camera Control Button, 4K120 fps" .

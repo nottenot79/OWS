@@ -1,0 +1,11 @@
+PREFIX ex: <http://example.org/football/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?name ?nationality ?team
+WHERE {
+  ?player a ex:Player ;
+          foaf:name ?name ;
+          ex:nationality ?nationality ;
+          ex:currentTeam ?team .
+}
+ORDER BY ?name

@@ -1,0 +1,87 @@
+@prefix ex: <http://example.org/football/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix schema: <https://schema.org/> .
+
+# Sample of the 100 entries
+ex:Lionel_Messi
+    a ex:Player ;
+    foaf:name "Lionel Messi" ;
+    ex:nationality "Argentina" ;
+    ex:birthDate "1987-06-24"^^xsd:date ;
+    ex:currentTeam "Inter Miami" ;
+    ex:achievement "World Cup Winner 2022, 8-time Ballon d'Or" .
+
+ex:Cristiano_Ronaldo
+    a ex:Player ;
+    foaf:name "Cristiano Ronaldo" ;
+    ex:nationality "Portugal" ;
+    ex:birthDate "1985-02-05"^^xsd:date ;
+    ex:currentTeam "Al Nassr" ;
+    ex:achievement "5-time Champions League Winner, 5-time Ballon d'Or" .
+
+ex:Kylian_Mbappe
+    a ex:Player ;
+    foaf:name "Kylian Mbappe" ;
+    ex:nationality "France" ;
+    ex:birthDate "1998-12-20"^^xsd:date ;
+    ex:currentTeam "Real Madrid" ;
+    ex:achievement "World Cup Winner 2018" .
+
+ex:Erling_Haaland
+    a ex:Player ;
+    foaf:name "Erling Haaland" ;
+    ex:nationality "Norway" ;
+    ex:birthDate "2000-07-21"^^xsd:date ;
+    ex:currentTeam "Manchester City" ;
+    ex:achievement "Treble Winner 2023, Premier League Goal Record" .
+
+ex:Kevin_De_Bruyne
+    a ex:Player ;
+    foaf:name "Kevin De Bruyne" ;
+    ex:nationality "Belgium" ;
+    ex:birthDate "1991-06-28"^^xsd:date ;
+    ex:currentTeam "Manchester City" ;
+    ex:achievement "Multiple Premier League Titles, 2-time PFA Player of the Year" .
+
+ex:Mohamed_Salah
+    a ex:Player ;
+    foaf:name "Mohamed Salah" ;
+    ex:nationality "Egypt" ;
+    ex:birthDate "1992-06-15"^^xsd:date ;
+    ex:currentTeam "Liverpool" ;
+    ex:achievement "Champions League Winner 2019, 3-time PL Golden Boot" .
+
+ex:Vinicius_Junior
+    a ex:Player ;
+    foaf:name "Vinicius Junior" ;
+    ex:nationality "Brazil" ;
+    ex:birthDate "2000-07-12"^^xsd:date ;
+    ex:currentTeam "Real Madrid" ;
+    ex:achievement "2-time Champions League Winner" .
+
+ex:Lamine_Yamal
+    a ex:Player ;
+    foaf:name "Lamine Yamal" ;
+    ex:nationality "Spain" ;
+    ex:birthDate "2007-07-13"^^xsd:date ;
+    ex:currentTeam "FC Barcelona" ;
+    ex:achievement "Euro 2024 Winner, Youngest Goalscorer in Euro History" .
+
+ex:Jude_Bellingham
+    a ex:Player ;
+    foaf:name "Jude Bellingham" ;
+    ex:nationality "England" ;
+    ex:birthDate "2003-06-29"^^xsd:date ;
+    ex:currentTeam "Real Madrid" ;
+    ex:achievement "Champions League Winner 2024, La Liga Player of the Season" .
+
+ex:Robert_Lewandowski
+    a ex:Player ;
+    foaf:name "Robert Lewandowski" ;
+    ex:nationality "Poland" ;
+    ex:birthDate "1988-08-21"^^xsd:date ;
+    ex:currentTeam "FC Barcelona" ;
+    ex:achievement "Champions League Winner 2020, 2-time FIFA Best Player" .
+
+# ... [The remaining 90 players would follow this exact pattern]

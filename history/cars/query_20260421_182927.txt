@@ -1,0 +1,13 @@
+PREFIX ex: <http://example.org/cars/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?model ?releaseDate ?price
+WHERE {
+  ?car a ex:Supercar ;
+       ex:model ?model ;
+       ex:releaseDate ?releaseDate ;
+       ex:price ?price .
+  
+  FILTER (?releaseDate > "2021-01-01"^^xsd:date && ?price > 2500000)
+}
+ORDER BY DESC(?price)

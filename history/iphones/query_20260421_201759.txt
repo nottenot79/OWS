@@ -1,0 +1,8 @@
+PREFIX ex: <http://example.org/apple/>
+
+SELECT ?model ?feature
+WHERE {
+  ?phone ex:model ?model ;
+         ex:newFeature ?feature .
+  FILTER (REGEX(?feature, "3G|LTE|5G", "i"))
+}

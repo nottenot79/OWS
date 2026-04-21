@@ -1,0 +1,9 @@
+PREFIX ex: <http://example.org/football/>
+
+SELECT ?nationality (COUNT(?player) AS ?totalPlayers)
+WHERE {
+  ?player ex:nationality ?nationality .
+}
+GROUP BY ?nationality
+HAVING (?totalPlayers > 0)
+ORDER BY DESC(?totalPlayers)

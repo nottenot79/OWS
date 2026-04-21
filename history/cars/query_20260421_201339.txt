@@ -1,0 +1,8 @@
+PREFIX ex: <http://example.org/cars/>
+
+SELECT ?model ?engine
+WHERE {
+  ?car ex:model ?model ;
+       ex:engine ?engine .
+  FILTER (CONTAINS(LCASE(?engine), "v12"))
+}

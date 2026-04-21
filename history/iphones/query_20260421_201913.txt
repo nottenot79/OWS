@@ -1,0 +1,10 @@
+PREFIX ex: <http://example.org/apple/>
+
+SELECT ?model ?releaseDate ?feature
+WHERE {
+  ?phone a ex:Smartphone ;
+         ex:model ?model ;
+         ex:releaseDate ?releaseDate ;
+         ex:newFeature ?feature .
+}
+ORDER BY ASC(?releaseDate)

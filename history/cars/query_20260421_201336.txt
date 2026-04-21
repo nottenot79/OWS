@@ -1,0 +1,10 @@
+PREFIX ex: <http://example.org/cars/>
+
+SELECT ?brand (COUNT(?car) AS ?totalModels) (AVG(?price) AS ?avgPrice)
+WHERE {
+  ?car a ex:Supercar ;
+       ex:brand ?brand ;
+       ex:price ?price .
+}
+GROUP BY ?brand
+ORDER BY DESC(?avgPrice)
